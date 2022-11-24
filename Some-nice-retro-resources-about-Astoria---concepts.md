@@ -1,4 +1,4 @@
-## Some nice retro-resources about Astoria
+## Some nice retro resources about Astoria + concepts
 
 
 - Don't suit up: Microsoft drops dress code for Android visitors
