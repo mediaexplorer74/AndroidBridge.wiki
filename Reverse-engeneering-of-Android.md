@@ -13,5 +13,11 @@ Inside APK
 
 ![image](https://github.com/mediaexplorer74/AndroidBridge/assets/12032735/e36f8f23-cfa9-4991-a60f-5f03da6be295)
 
+Extract & Analyze
+
+![image](https://github.com/mediaexplorer74/AndroidBridge/assets/12032735/2b1df893-4403-4424-81ee-7c41359c6c71)
+
+
+
 
 
