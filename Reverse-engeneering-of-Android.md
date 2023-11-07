@@ -9,4 +9,9 @@ Filesystem layout:
 
 ![image](https://github.com/mediaexplorer74/AndroidBridge/assets/12032735/952429bf-6d32-4777-b68e-0e1c10ecaa1e)
 
+Inside APK
+
+![image](https://github.com/mediaexplorer74/AndroidBridge/assets/12032735/e36f8f23-cfa9-4991-a60f-5f03da6be295)
+
+
 
